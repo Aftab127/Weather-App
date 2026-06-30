@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <h1 id="titletext">Weather App</h1>
+    <div class="container">
+        <div class="currentweather">
+            
+            <div class="firstrow">
+            <section id="DD">
+            <h1 class="day">Day</h1>
+            <h1 class="date">Date</h1>
+            <h2 class="time">Time</h2>
+            </section>
+            <h1 class="cityname"></h1>
+            </div>
+            <div class="Secondrow">
+                <img class="icon" src="" alt="weathericon">
+            </div>
+            <div class="thirdrow">
+                <h1 class="temp">Temperature</h1>
+                <h1 class="wind">Wind</h1>
+                <h1 class="hmdt">Humidity</h1>
+            </div>        
+            <div class="fourthrow">
+                <h1 class="tempValue">00</h1>
+                <div class="wnd">
+                <h1 class="windValue">00</h1>
+                <img src="wind (1).png" id="windicon" >
+                </div>
+                <div class="humidity">
+                <h1 class="hmdtValue">00</h1>
+                <img src="humidity.png" id="hmdticon" >
+                </div>
+            </div>
+        </div>
+        
+        <div class="weatherforecast">
+            <form class="search">
+            <label for="city">Enter City:</label>
+            <input type="text" id="citysrch" name="city" placeholder=" e.g Madinah">
+            <button type="button" class="wt">Get Weather</button>
+        </form>
+            <div class="days">            
+                <div class="day1">
+                <h2>Day</h2>
+                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="forecastIcon">
+                <h1>25°C</h1>
+            </div>
+            <div class="day2">
+                <h2>Day</h2>
+                <img src="" alt="forecastIcon">
+                <h1>25°C</h1>
+            </div>
+            <div class="day3">
+                <h2>Day</h2>
+                <img src="" alt="forecastIcon">
+                <h1>25°C</h1>
+            </div>
+            <div class="day4">
+                <h2>Day</h2>
+                <img src="" alt="forecastIcon">
+                <h1>25°C</h1>
+            </div>
+            </div>
+
+        </div>
+        
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
